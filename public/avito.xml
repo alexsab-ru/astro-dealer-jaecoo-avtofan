@@ -660,7 +660,7 @@ ________&lt;br /&gt;
 		<Maintenance>
 			<Option>На гарантии</Option>
 		</Maintenance>
-		<MaxDiscount>1100000</MaxDiscount>
+		<MaxDiscount>1370700</MaxDiscount>
 		<OnlyOnAvito>Нет</OnlyOnAvito>
 		<RegInRussia>Не на учете в РФ</RegInRussia>
 		<ActiveSafety>
@@ -684,7 +684,7 @@ ________&lt;br /&gt;
 			<Option>Адаптивное освещение</Option>
 		</LightsOptions>
 		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>600000</CreditDiscount>
+		<CreditDiscount>770700</CreditDiscount>
 		<MemorySettings>
 			<Option>Передних сидений</Option>
 		</MemorySettings>
@@ -695,7 +695,7 @@ ________&lt;br /&gt;
 			<Option>Кожаный руль</Option>
 			<Option>Люк</Option>
 		</InteriorOptions>
-		<TradeinDiscount>500000</TradeinDiscount>
+		<TradeinDiscount>600000</TradeinDiscount>
 		<DrivingAssistance>
 			<Option>Бортовой компьютер</Option>
 			<Option>Круиз-контроль</Option>
@@ -1131,230 +1131,6 @@ ________&lt;br /&gt;
 			<Option>Круиз-контроль</Option>
 			<Option>Парктроник задний</Option>
 			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_82277263</Id>
-		<VIN>EDXDB21B6TG016804</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Серый</Color>
-		<Doors>5</Doors>
-		<Model>J7</Model>
-		<Power>150</Power>
-		<Price>2849000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/0734552b-8ab0-4fc3-b00a-ba6edda38b3b/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/be89f649-b865-4e34-b0f7-cba8876b1d8d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14329006/2af1c098-e42b-412c-a118-bb78f4a06baa/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/9fcafd30-80af-45cf-966f-86221630157f/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/15032987/a886cb8b-37f9-4e3c-852b-c7784ca4755b/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18093748/fae35961-5618-4d7f-9b39-8c077242cee5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/58080443-dce8-4432-a288-988411d5f6e5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/abbee58a-a5ff-4605-a2c6-413ea1aaf7eb/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20970839/0d0dd233-2b50-494a-acfc-3d3f611d68b7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18093748/222ebc7e-20e6-4bc8-9f01-96531a94a2be/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20823580/04be8f99-fd64-420b-a6e9-9d71bea1f18f/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/09557137-8601-4167-8f13-d6c53aeae335/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/15032987/005617e0-6396-4c05-b338-9e076051f288/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/214dd581-3b5f-4371-b293-76aaa7123073/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/871c9f65-1a56-424d-9a00-e689f9336702/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/4e7b00fb-d10d-4e14-8dde-40f488f0b855/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16456566/92bf4292-0d13-4065-b37a-a9b319b8aee9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/7c472ab6-59fd-4b21-a6c0-6328d8daf558/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/6c53d888-81d7-44d7-a8bf-5fbd1c8c0112/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21565636/bd632c66-b901-4822-8b22-06d5921fd95a/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/9bf6b9c5-d9c0-4f58-ba9b-180cdfeef440/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/9442af90-c282-42a8-bea8-69db8e000a9d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/9656d59d-b7bd-488e-8990-236f819fee4a/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/ac6a1a24-5484-4d1c-a35a-5cc8898cb874/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/f8af55b9-e629-4728-ad11-a94ffcf17c8a/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20970839/cf6cc5d5-8fe7-4894-89fe-c2df6a162194/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/24f0efeb-77cd-4295-8527-a34cccf97938/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14044749/f2daa162-b02e-48cb-b309-aa55755e6e37/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>18"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-			<Option>Шторки</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.6</EngineSize>
-		<Generation>I рестайлинг (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 13 984 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J7 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J7 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.!&lt;br /&gt;
-JAECOO J7 — это уверенность на дорогах и за пределами асфальта. Харизматичный внедорожник, в котором классические штрихи идеально сбалансированы с элементами роскоши и самыми передовыми технологиями XXI века.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ:&lt;br /&gt;
-📍 Двигатель: Мощный 1.6 Turbo (на выбор 150 л.с. или 186 л.с., крутящий момент 275 Нм). Динамичный разгон до сотки от 9.2 сек.&lt;br /&gt;
-📍 Привод: Доступен с передним (2WD) или интеллектуальным полным приводом (AWD) от всемирно известных ZF и Borgwarner.&lt;br /&gt;
-📍 Экстерьер: Цепляющий дизайн со светодиодной оптикой, 19-дюймовыми литыми дисками и выдвигающимися дверными ручками (не боятся обледенения).&lt;br /&gt;
-📍 Безопасность: Силовой каркас на 80% из высокопрочной стали, 7 подушек безопасности и полный комплекс ассистентов ADAS (адаптивный круиз, удержание в полосе, контроль слепых зон и автопереключение света).&lt;br /&gt;
-📍 Салон: Современный минимализм с панорамной крышей. Спортивные кресла с вентиляцией, подогревом и памятью настроек. Многофункциональный усеченный руль.&lt;br /&gt;
-📍 Мультимедиа: Огромный дисплей 14,8” (быстрый процессор Snapdragon 8155), проекция HUD, встроенная навигация, телематика и сервисы VK.&lt;br /&gt;
-📍 Практичность: Двухуровневое багажное отделение с удобным дистанционным открытием без помощи рук.&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ 7 лет поддержки: До 200 000 км пробега полной уверенности (официальный сервис + оригинальные детали).&lt;br /&gt;
-✅ Премиум-сервис: Помощь на дорогах, услуга «Автоконсьерж» и доступ в закрытый Автоклуб владельцев.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом, повторителями поворотов&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) спереди&lt;br /&gt;
-Ю-Эс-Би (USB) тип C (Type-C)&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 10.25 дюйма&lt;br /&gt;
-Датчик превышения заданной скорости/ограничитель скорости&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Уведомление о превышении скорости&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Система остановки/запуска двигателя Start/Stop&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4 направлениях&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-2 шторки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Камера заднего вида с динамическими линиями разметки&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Ручки для пассажиров с микролифтом&lt;br /&gt;
-Потолочные светодиодные светильники для 2 ряда сидений&lt;br /&gt;
-Раздвижная шторка багажника&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Серый металлик (серо-голубой)&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 18 дюймов&lt;br /&gt;
-Шины 235/55R18&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>854700</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В наличии</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.6 TGDI DCT (150 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>454700</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>400000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Камера заднего вида</Option>
 			<Option>Датчик света</Option>
 		</DrivingAssistance>
 		<InsuranceDiscount>0</InsuranceDiscount>
@@ -2745,7 +2521,7 @@ ________&lt;br /&gt;
 		<Maintenance>
 			<Option>На гарантии</Option>
 		</Maintenance>
-		<MaxDiscount>977700</MaxDiscount>
+		<MaxDiscount>699000</MaxDiscount>
 		<OnlyOnAvito>Нет</OnlyOnAvito>
 		<RegInRussia>Не на учете в РФ</RegInRussia>
 		<ActiveSafety>
@@ -2765,7 +2541,7 @@ ________&lt;br /&gt;
 			<Option>Складывания зеркал</Option>
 		</ElectricDrive>
 		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>577700</CreditDiscount>
+		<CreditDiscount>399000</CreditDiscount>
 		<AntitheftSystem>
 			<Option>Центральный замок</Option>
 			<Option>Иммобилайзер</Option>
@@ -2773,7 +2549,7 @@ ________&lt;br /&gt;
 		<InteriorOptions>
 			<Option>Кожаный руль</Option>
 		</InteriorOptions>
-		<TradeinDiscount>400000</TradeinDiscount>
+		<TradeinDiscount>300000</TradeinDiscount>
 		<DrivingAssistance>
 			<Option>Бортовой компьютер</Option>
 			<Option>Круиз-контроль</Option>
@@ -2785,15 +2561,15 @@ ________&lt;br /&gt;
 		<InsuranceDiscount>0</InsuranceDiscount>
 	</Ad>
 	<Ad>
-		<Id>CME_83743237</Id>
-		<VIN>EDXDB21B8TG013774</VIN>
+		<Id>CME_83743235</Id>
+		<VIN>EDXDB21B8SC077044</VIN>
 		<Make>JAECOO</Make>
-		<Year>2026</Year>
+		<Year>2025</Year>
 		<Color>Белый</Color>
 		<Doors>5</Doors>
 		<Model>J7</Model>
 		<Power>150</Power>
-		<Price>2849000</Price>
+		<Price>3119000</Price>
 		<Images>
 			<Image url="https://avatars.avto.ru/get-cme-media/20625098/afa41950-091b-4e46-9c31-07cb6d5386a1/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/20625098/774a40ce-5083-4cea-bdd7-3666fe62e94c/optimize-png-jpeg" />
@@ -2827,6 +2603,7 @@ ________&lt;br /&gt;
 		<CarType>Новые</CarType>
 		<Heating>
 			<Option>Передних сидений</Option>
+			<Option>Задних сидений</Option>
 			<Option>Зеркал</Option>
 			<Option>Руля</Option>
 		</Heating>
@@ -2881,24 +2658,32 @@ JAECOO J7 — это уверенность на дорогах и за пред
 Обогрев лобового стекла&lt;br /&gt;
 Обогрев форсунок стеклоомывателя&lt;br /&gt;
 Обогрев передних сидений&lt;br /&gt;
+Обогрев сидений второго ряда&lt;br /&gt;
 Обогрев рулевого колеса&lt;br /&gt;
 Боковые зеркала с электрической регулировкой&lt;br /&gt;
 Электропривод складывания зеркал заднего вида&lt;br /&gt;
 Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
 Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
+Пассажирское сиденье с электрической регулировкой в 4 направлениях&lt;br /&gt;
 Электрический усилитель рулевого управления&lt;br /&gt;
 Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
 Многофункциональное рулевое колесо&lt;br /&gt;
 Климат-контроль, 2 зоны&lt;br /&gt;
 Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
+Вентиляция передних сидений&lt;br /&gt;
+Панорамный люк&lt;br /&gt;
+Аудиосистема с 8 динамиками&lt;br /&gt;
 Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
+Голосовое управление&lt;br /&gt;
+Беспроводная зарядка для смартфона мощностью 50 Вт (50W)&lt;br /&gt;
 Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
 Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
 2 разъема Ю-Эс-Би (USB) спереди&lt;br /&gt;
 Ю-Эс-Би (USB) тип C (Type-C)&lt;br /&gt;
 2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
 Задние датчики парковки&lt;br /&gt;
+Передние датчики парковки&lt;br /&gt;
+Электропривод двери багажника (открытие багажника без помощи рук)&lt;br /&gt;
 Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
 Выбор режима вождения&lt;br /&gt;
 Цветной экран с бортовым компьютером в панели приборов 10.25 дюйма&lt;br /&gt;
@@ -2906,11 +2691,13 @@ JAECOO J7 — это уверенность на дорогах и за пред
 Круиз-контроль&lt;br /&gt;
 Запуск двигателя кнопкой&lt;br /&gt;
 Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
+Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
 Светодиодные задние фонари&lt;br /&gt;
 Уведомление о превышении скорости&lt;br /&gt;
 Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
+Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
+Электрохромное зеркало заднего вида&lt;br /&gt;
 Система остановки/запуска двигателя Start/Stop&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4 направлениях&lt;br /&gt;
 ———————————————————————————&lt;br /&gt;
 БЕЗОПАСНОСТЬ&lt;br /&gt;
 ———————————————————————————&lt;br /&gt;
@@ -2922,10 +2709,19 @@ JAECOO J7 — это уверенность на дорогах и за пред
 Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
 Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
 Ассистент спуска с горы (HDC)&lt;br /&gt;
+Ассистент удержания в полосе (LKA)&lt;br /&gt;
+Система мониторинга слепых зон Би-Эс-Ди (BSD)&lt;br /&gt;
+Система помощи при смене полосы Эл-Си-Эй (LCA)&lt;br /&gt;
+Предупреждение при опасности при открытии дверей Ди-О-Дабл-ю (DOW)&lt;br /&gt;
+Предупреждение о заднем перекрестном столкновении Ар-Си-Ти-Эй (RCTA)&lt;br /&gt;
+Система предупреждения о фронтальном столкновении (FCW)&lt;br /&gt;
+Система предотвращения заднего перекрестного столкновения (RCTB)&lt;br /&gt;
+Автоматическое переключение ближнего и дальнего света (IHC)&lt;br /&gt;
 Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Камера заднего вида с динамическими линиями разметки&lt;br /&gt;
+Система кругового обзора 540°&lt;br /&gt;
 Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
 Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
+Предупреждение о покидании полосы (LDW)&lt;br /&gt;
 Иммобилайзер&lt;br /&gt;
 ЭРА-ГЛОНАСС&lt;br /&gt;
 Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
@@ -2940,14 +2736,16 @@ JAECOO J7 — это уверенность на дорогах и за пред
 Цвет коврового покрытия: черный&lt;br /&gt;
 Цвет потолка: черный&lt;br /&gt;
 Рулевое колесо с отделкой кожей&lt;br /&gt;
+Акустическое лобовое стекло&lt;br /&gt;
+Многослойные передние стекла&lt;br /&gt;
 Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
 Дефлекторы для 2 ряда&lt;br /&gt;
 Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
+Подсветка в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
 Подсветка перчаточного отделения&lt;br /&gt;
 Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
 Ручки для пассажиров с микролифтом&lt;br /&gt;
 Потолочные светодиодные светильники для 2 ряда сидений&lt;br /&gt;
-Раздвижная шторка багажника&lt;br /&gt;
 Подсветка багажного отделения&lt;br /&gt;
 ———————————————————————————&lt;br /&gt;
 ЭКСТЕРЬЕР&lt;br /&gt;
@@ -2963,7 +2761,7 @@ ________&lt;br /&gt;
 		<Maintenance>
 			<Option>На гарантии</Option>
 		</Maintenance>
-		<MaxDiscount>854700</MaxDiscount>
+		<MaxDiscount>935700</MaxDiscount>
 		<OnlyOnAvito>Нет</OnlyOnAvito>
 		<RegInRussia>Не на учете в РФ</RegInRussia>
 		<ActiveSafety>
@@ -2974,28 +2772,36 @@ ________&lt;br /&gt;
 		<ContactPhone>78482270470</ContactPhone>
 		<Modification>1.6 TGDI DCT (150 л.с.)</Modification>
 		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
+		<Complectation>Престиж</Complectation>
 		<ContactMethod>По телефону и в сообщениях</ContactMethod>
 		<ElectricDrive>
+			<Option>Передних сидений</Option>
 			<Option>Передних сидений</Option>
 			<Option>Зеркал</Option>
 			<Option>Складывания зеркал</Option>
 		</ElectricDrive>
+		<LightsOptions>
+			<Option>Адаптивное освещение</Option>
+		</LightsOptions>
 		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>454700</CreditDiscount>
+		<CreditDiscount>535700</CreditDiscount>
 		<AntitheftSystem>
 			<Option>Центральный замок</Option>
 			<Option>Иммобилайзер</Option>
 		</AntitheftSystem>
 		<InteriorOptions>
 			<Option>Кожаный руль</Option>
+			<Option>Люк</Option>
 		</InteriorOptions>
 		<TradeinDiscount>400000</TradeinDiscount>
 		<DrivingAssistance>
 			<Option>Бортовой компьютер</Option>
 			<Option>Круиз-контроль</Option>
+			<Option>Парктроник передний</Option>
 			<Option>Парктроник задний</Option>
 			<Option>Камера заднего вида</Option>
+			<Option>Система контроля слепых зон</Option>
+			<Option>Датчик дождя</Option>
 			<Option>Датчик света</Option>
 		</DrivingAssistance>
 		<InsuranceDiscount>0</InsuranceDiscount>
@@ -3213,7 +3019,7 @@ ________&lt;br /&gt;
 		<Maintenance>
 			<Option>На гарантии</Option>
 		</Maintenance>
-		<MaxDiscount>1100000</MaxDiscount>
+		<MaxDiscount>1393500</MaxDiscount>
 		<OnlyOnAvito>Нет</OnlyOnAvito>
 		<RegInRussia>Не на учете в РФ</RegInRussia>
 		<ActiveSafety>
@@ -3236,7 +3042,7 @@ ________&lt;br /&gt;
 			<Option>Адаптивное освещение</Option>
 		</LightsOptions>
 		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>600000</CreditDiscount>
+		<CreditDiscount>793500</CreditDiscount>
 		<MemorySettings>
 			<Option>Передних сидений</Option>
 		</MemorySettings>
@@ -3247,7 +3053,7 @@ ________&lt;br /&gt;
 			<Option>Кожаный руль</Option>
 			<Option>Люк</Option>
 		</InteriorOptions>
-		<TradeinDiscount>500000</TradeinDiscount>
+		<TradeinDiscount>600000</TradeinDiscount>
 		<DrivingAssistance>
 			<Option>Бортовой компьютер</Option>
 			<Option>Круиз-контроль</Option>
@@ -4628,7 +4434,7 @@ ________&lt;br /&gt;
 		<Maintenance>
 			<Option>На гарантии</Option>
 		</Maintenance>
-		<MaxDiscount>977700</MaxDiscount>
+		<MaxDiscount>699000</MaxDiscount>
 		<OnlyOnAvito>Нет</OnlyOnAvito>
 		<RegInRussia>Не на учете в РФ</RegInRussia>
 		<ActiveSafety>
@@ -4648,7 +4454,7 @@ ________&lt;br /&gt;
 			<Option>Складывания зеркал</Option>
 		</ElectricDrive>
 		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>577700</CreditDiscount>
+		<CreditDiscount>399000</CreditDiscount>
 		<AntitheftSystem>
 			<Option>Центральный замок</Option>
 			<Option>Иммобилайзер</Option>
@@ -4656,7 +4462,7 @@ ________&lt;br /&gt;
 		<InteriorOptions>
 			<Option>Кожаный руль</Option>
 		</InteriorOptions>
-		<TradeinDiscount>400000</TradeinDiscount>
+		<TradeinDiscount>300000</TradeinDiscount>
 		<DrivingAssistance>
 			<Option>Бортовой компьютер</Option>
 			<Option>Круиз-контроль</Option>
@@ -4894,15 +4700,15 @@ ________&lt;br /&gt;
 		<InsuranceDiscount>0</InsuranceDiscount>
 	</Ad>
 	<Ad>
-		<Id>CME_84027533</Id>
-		<VIN>EDXDD21B5TJ009310</VIN>
+		<Id>CME_84027535</Id>
+		<VIN>EDXDB21B1SD046776</VIN>
 		<Make>JAECOO</Make>
-		<Year>2026</Year>
+		<Year>2025</Year>
 		<Color>Белый</Color>
 		<Doors>5</Doors>
 		<Model>J7</Model>
 		<Power>150</Power>
-		<Price>2849000</Price>
+		<Price>3119000</Price>
 		<Images>
 			<Image url="https://avatars.avto.ru/get-cme-media/20358284/a427fbdb-4d89-4945-873d-d71433137db5/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/20625098/afa41950-091b-4e46-9c31-07cb6d5386a1/optimize-png-jpeg" />
@@ -4914,10 +4720,10 @@ ________&lt;br /&gt;
 			<Image url="https://avatars.avto.ru/get-cme-media/20625098/d5afbe40-a0b7-4a36-80e3-0090ea669124/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/20292991/2c21784b-dbe9-42df-bde8-4c4877dc4507/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/16422223/7503cd97-2e36-40b6-99c3-6ce1c33d66fa/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20625098/774a40ce-5083-4cea-bdd7-3666fe62e94c/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/18038845/2d3e9f11-e691-4bca-b43f-12198aa7f42b/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20330841/45affa08-2167-40aa-bbc2-e16c32a37ce9/optimize-png-jpeg" />
+			<Image url="https://avatars.avto.ru/get-cme-media/20625098/774a40ce-5083-4cea-bdd7-3666fe62e94c/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/20625098/c20f3cc8-a4a1-421d-a64f-b5b983035de0/optimize-png-jpeg" />
+			<Image url="https://avatars.avto.ru/get-cme-media/20330841/45affa08-2167-40aa-bbc2-e16c32a37ce9/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/19978538/9bd1fc58-2328-4c54-b98f-f2f533b4f6f5/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/20475191/8458c93d-f70c-4b92-b987-a8a89f054133/optimize-png-jpeg" />
 			<Image url="https://avatars.avto.ru/get-cme-media/20442986/63e0da58-5639-4b77-a9b0-14b6d41d37fd/optimize-png-jpeg" />
@@ -4936,6 +4742,7 @@ ________&lt;br /&gt;
 		<CarType>Новые</CarType>
 		<Heating>
 			<Option>Передних сидений</Option>
+			<Option>Задних сидений</Option>
 			<Option>Зеркал</Option>
 			<Option>Руля</Option>
 		</Heating>
@@ -4990,24 +4797,32 @@ JAECOO J7 — это уверенность на дорогах и за пред
 Обогрев лобового стекла&lt;br /&gt;
 Обогрев форсунок стеклоомывателя&lt;br /&gt;
 Обогрев передних сидений&lt;br /&gt;
+Обогрев сидений второго ряда&lt;br /&gt;
 Обогрев рулевого колеса&lt;br /&gt;
 Боковые зеркала с электрической регулировкой&lt;br /&gt;
 Электропривод складывания зеркал заднего вида&lt;br /&gt;
 Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
 Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
+Пассажирское сиденье с электрической регулировкой в 4 направлениях&lt;br /&gt;
 Электрический усилитель рулевого управления&lt;br /&gt;
 Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
 Многофункциональное рулевое колесо&lt;br /&gt;
 Климат-контроль, 2 зоны&lt;br /&gt;
 Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
+Вентиляция передних сидений&lt;br /&gt;
+Панорамный люк&lt;br /&gt;
+Аудиосистема с 8 динамиками&lt;br /&gt;
 Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
+Голосовое управление&lt;br /&gt;
+Беспроводная зарядка для смартфона мощностью 50 Вт (50W)&lt;br /&gt;
 Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
 Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
 2 разъема Ю-Эс-Би (USB) спереди&lt;br /&gt;
 Ю-Эс-Би (USB) тип C (Type-C)&lt;br /&gt;
 2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
 Задние датчики парковки&lt;br /&gt;
+Передние датчики парковки&lt;br /&gt;
+Электропривод двери багажника (открытие багажника без помощи рук)&lt;br /&gt;
 Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
 Выбор режима вождения&lt;br /&gt;
 Цветной экран с бортовым компьютером в панели приборов 10.25 дюйма&lt;br /&gt;
@@ -5015,11 +4830,13 @@ JAECOO J7 — это уверенность на дорогах и за пред
 Круиз-контроль&lt;br /&gt;
 Запуск двигателя кнопкой&lt;br /&gt;
 Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
+Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
 Светодиодные задние фонари&lt;br /&gt;
 Уведомление о превышении скорости&lt;br /&gt;
 Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
+Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
+Электрохромное зеркало заднего вида&lt;br /&gt;
 Система остановки/запуска двигателя Start/Stop&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4 направлениях&lt;br /&gt;
 ———————————————————————————&lt;br /&gt;
 БЕЗОПАСНОСТЬ&lt;br /&gt;
 ———————————————————————————&lt;br /&gt;
@@ -5031,10 +4848,19 @@ JAECOO J7 — это уверенность на дорогах и за пред
 Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
 Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
 Ассистент спуска с горы (HDC)&lt;br /&gt;
+Ассистент удержания в полосе (LKA)&lt;br /&gt;
+Система мониторинга слепых зон Би-Эс-Ди (BSD)&lt;br /&gt;
+Система помощи при смене полосы Эл-Си-Эй (LCA)&lt;br /&gt;
+Предупреждение при опасности при открытии дверей Ди-О-Дабл-ю (DOW)&lt;br /&gt;
+Предупреждение о заднем перекрестном столкновении Ар-Си-Ти-Эй (RCTA)&lt;br /&gt;
+Система предупреждения о фронтальном столкновении (FCW)&lt;br /&gt;
+Система предотвращения заднего перекрестного столкновения (RCTB)&lt;br /&gt;
+Автоматическое переключение ближнего и дальнего света (IHC)&lt;br /&gt;
 Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Камера заднего вида с динамическими линиями разметки&lt;br /&gt;
+Система кругового обзора 540°&lt;br /&gt;
 Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
 Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
+Предупреждение о покидании полосы (LDW)&lt;br /&gt;
 Иммобилайзер&lt;br /&gt;
 ЭРА-ГЛОНАСС&lt;br /&gt;
 Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
@@ -5049,14 +4875,16 @@ JAECOO J7 — это уверенность на дорогах и за пред
 Цвет коврового покрытия: черный&lt;br /&gt;
 Цвет потолка: черный&lt;br /&gt;
 Рулевое колесо с отделкой кожей&lt;br /&gt;
+Акустическое лобовое стекло&lt;br /&gt;
+Многослойные передние стекла&lt;br /&gt;
 Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
 Дефлекторы для 2 ряда&lt;br /&gt;
 Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
+Подсветка в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
 Подсветка перчаточного отделения&lt;br /&gt;
 Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
 Ручки для пассажиров с микролифтом&lt;br /&gt;
 Потолочные светодиодные светильники для 2 ряда сидений&lt;br /&gt;
-Раздвижная шторка багажника&lt;br /&gt;
 Подсветка багажного отделения&lt;br /&gt;
 ———————————————————————————&lt;br /&gt;
 ЭКСТЕРЬЕР&lt;br /&gt;
@@ -5072,7 +4900,7 @@ ________&lt;br /&gt;
 		<Maintenance>
 			<Option>На гарантии</Option>
 		</Maintenance>
-		<MaxDiscount>854700</MaxDiscount>
+		<MaxDiscount>935700</MaxDiscount>
 		<OnlyOnAvito>Нет</OnlyOnAvito>
 		<RegInRussia>Не на учете в РФ</RegInRussia>
 		<ActiveSafety>
@@ -5083,252 +4911,36 @@ ________&lt;br /&gt;
 		<ContactPhone>78482270470</ContactPhone>
 		<Modification>1.6 TGDI DCT (150 л.с.)</Modification>
 		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
+		<Complectation>Престиж</Complectation>
 		<ContactMethod>По телефону и в сообщениях</ContactMethod>
 		<ElectricDrive>
+			<Option>Передних сидений</Option>
 			<Option>Передних сидений</Option>
 			<Option>Зеркал</Option>
 			<Option>Складывания зеркал</Option>
 		</ElectricDrive>
+		<LightsOptions>
+			<Option>Адаптивное освещение</Option>
+		</LightsOptions>
 		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>454700</CreditDiscount>
+		<CreditDiscount>535700</CreditDiscount>
 		<AntitheftSystem>
 			<Option>Центральный замок</Option>
 			<Option>Иммобилайзер</Option>
 		</AntitheftSystem>
 		<InteriorOptions>
 			<Option>Кожаный руль</Option>
+			<Option>Люк</Option>
 		</InteriorOptions>
 		<TradeinDiscount>400000</TradeinDiscount>
 		<DrivingAssistance>
 			<Option>Бортовой компьютер</Option>
 			<Option>Круиз-контроль</Option>
+			<Option>Парктроник передний</Option>
 			<Option>Парктроник задний</Option>
 			<Option>Камера заднего вида</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84027534</Id>
-		<VIN>EDXDD21B1TJ005447</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Серый</Color>
-		<Doors>5</Doors>
-		<Model>J7</Model>
-		<Power>150</Power>
-		<Price>2849000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/0734552b-8ab0-4fc3-b00a-ba6edda38b3b/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/be89f649-b865-4e34-b0f7-cba8876b1d8d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14329006/2af1c098-e42b-412c-a118-bb78f4a06baa/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/9fcafd30-80af-45cf-966f-86221630157f/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/15032987/a886cb8b-37f9-4e3c-852b-c7784ca4755b/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18093748/fae35961-5618-4d7f-9b39-8c077242cee5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/58080443-dce8-4432-a288-988411d5f6e5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/abbee58a-a5ff-4605-a2c6-413ea1aaf7eb/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20970839/0d0dd233-2b50-494a-acfc-3d3f611d68b7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18093748/222ebc7e-20e6-4bc8-9f01-96531a94a2be/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20823580/04be8f99-fd64-420b-a6e9-9d71bea1f18f/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/09557137-8601-4167-8f13-d6c53aeae335/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/15032987/005617e0-6396-4c05-b338-9e076051f288/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/214dd581-3b5f-4371-b293-76aaa7123073/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/871c9f65-1a56-424d-9a00-e689f9336702/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/4e7b00fb-d10d-4e14-8dde-40f488f0b855/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16456566/92bf4292-0d13-4065-b37a-a9b319b8aee9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/7c472ab6-59fd-4b21-a6c0-6328d8daf558/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/6c53d888-81d7-44d7-a8bf-5fbd1c8c0112/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21565636/bd632c66-b901-4822-8b22-06d5921fd95a/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/9bf6b9c5-d9c0-4f58-ba9b-180cdfeef440/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/9442af90-c282-42a8-bea8-69db8e000a9d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20997340/9656d59d-b7bd-488e-8990-236f819fee4a/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/ac6a1a24-5484-4d1c-a35a-5cc8898cb874/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/f8af55b9-e629-4728-ad11-a94ffcf17c8a/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20970839/cf6cc5d5-8fe7-4894-89fe-c2df6a162194/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/24f0efeb-77cd-4295-8527-a34cccf97938/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14044749/f2daa162-b02e-48cb-b309-aa55755e6e37/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>18"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-			<Option>Шторки</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.6</EngineSize>
-		<Generation>I рестайлинг (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 13 984 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J7 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J7 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.!&lt;br /&gt;
-JAECOO J7 — это уверенность на дорогах и за пределами асфальта. Харизматичный внедорожник, в котором классические штрихи идеально сбалансированы с элементами роскоши и самыми передовыми технологиями XXI века.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ:&lt;br /&gt;
-📍 Двигатель: Мощный 1.6 Turbo (на выбор 150 л.с. или 186 л.с., крутящий момент 275 Нм). Динамичный разгон до сотки от 9.2 сек.&lt;br /&gt;
-📍 Привод: Доступен с передним (2WD) или интеллектуальным полным приводом (AWD) от всемирно известных ZF и Borgwarner.&lt;br /&gt;
-📍 Экстерьер: Цепляющий дизайн со светодиодной оптикой, 19-дюймовыми литыми дисками и выдвигающимися дверными ручками (не боятся обледенения).&lt;br /&gt;
-📍 Безопасность: Силовой каркас на 80% из высокопрочной стали, 7 подушек безопасности и полный комплекс ассистентов ADAS (адаптивный круиз, удержание в полосе, контроль слепых зон и автопереключение света).&lt;br /&gt;
-📍 Салон: Современный минимализм с панорамной крышей. Спортивные кресла с вентиляцией, подогревом и памятью настроек. Многофункциональный усеченный руль.&lt;br /&gt;
-📍 Мультимедиа: Огромный дисплей 14,8” (быстрый процессор Snapdragon 8155), проекция HUD, встроенная навигация, телематика и сервисы VK.&lt;br /&gt;
-📍 Практичность: Двухуровневое багажное отделение с удобным дистанционным открытием без помощи рук.&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ 7 лет поддержки: До 200 000 км пробега полной уверенности (официальный сервис + оригинальные детали).&lt;br /&gt;
-✅ Премиум-сервис: Помощь на дорогах, услуга «Автоконсьерж» и доступ в закрытый Автоклуб владельцев.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом, повторителями поворотов&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) спереди&lt;br /&gt;
-Ю-Эс-Би (USB) тип C (Type-C)&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 10.25 дюйма&lt;br /&gt;
-Датчик превышения заданной скорости/ограничитель скорости&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Уведомление о превышении скорости&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Система остановки/запуска двигателя Start/Stop&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4 направлениях&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-2 шторки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Камера заднего вида с динамическими линиями разметки&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Ручки для пассажиров с микролифтом&lt;br /&gt;
-Потолочные светодиодные светильники для 2 ряда сидений&lt;br /&gt;
-Раздвижная шторка багажника&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Серый металлик (серо-голубой)&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 18 дюймов&lt;br /&gt;
-Шины 235/55R18&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>854700</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В пути</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.6 TGDI DCT (150 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>454700</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>400000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Камера заднего вида</Option>
+			<Option>Система контроля слепых зон</Option>
+			<Option>Датчик дождя</Option>
 			<Option>Датчик света</Option>
 		</DrivingAssistance>
 		<InsuranceDiscount>0</InsuranceDiscount>
@@ -5546,7 +5158,7 @@ ________&lt;br /&gt;
 		<Maintenance>
 			<Option>На гарантии</Option>
 		</Maintenance>
-		<MaxDiscount>1100000</MaxDiscount>
+		<MaxDiscount>1393500</MaxDiscount>
 		<OnlyOnAvito>Нет</OnlyOnAvito>
 		<RegInRussia>Не на учете в РФ</RegInRussia>
 		<ActiveSafety>
@@ -5569,7 +5181,7 @@ ________&lt;br /&gt;
 			<Option>Адаптивное освещение</Option>
 		</LightsOptions>
 		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>600000</CreditDiscount>
+		<CreditDiscount>793500</CreditDiscount>
 		<MemorySettings>
 			<Option>Передних сидений</Option>
 		</MemorySettings>
@@ -5580,7 +5192,7 @@ ________&lt;br /&gt;
 			<Option>Кожаный руль</Option>
 			<Option>Люк</Option>
 		</InteriorOptions>
-		<TradeinDiscount>500000</TradeinDiscount>
+		<TradeinDiscount>600000</TradeinDiscount>
 		<DrivingAssistance>
 			<Option>Бортовой компьютер</Option>
 			<Option>Круиз-контроль</Option>
@@ -6013,7 +5625,7 @@ ________&lt;br /&gt;
 		<Maintenance>
 			<Option>На гарантии</Option>
 		</Maintenance>
-		<MaxDiscount>1100000</MaxDiscount>
+		<MaxDiscount>1370700</MaxDiscount>
 		<OnlyOnAvito>Нет</OnlyOnAvito>
 		<RegInRussia>Не на учете в РФ</RegInRussia>
 		<ActiveSafety>
@@ -6036,7 +5648,7 @@ ________&lt;br /&gt;
 			<Option>Адаптивное освещение</Option>
 		</LightsOptions>
 		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>600000</CreditDiscount>
+		<CreditDiscount>770700</CreditDiscount>
 		<MemorySettings>
 			<Option>Передних сидений</Option>
 		</MemorySettings>
@@ -6047,7 +5659,7 @@ ________&lt;br /&gt;
 			<Option>Кожаный руль</Option>
 			<Option>Люк</Option>
 		</InteriorOptions>
-		<TradeinDiscount>500000</TradeinDiscount>
+		<TradeinDiscount>600000</TradeinDiscount>
 		<DrivingAssistance>
 			<Option>Бортовой компьютер</Option>
 			<Option>Круиз-контроль</Option>
@@ -6220,2527 +5832,6 @@ JAECOO J6 — это баланс классического строгого д
 ЭКСТЕРЬЕР&lt;br /&gt;
 ———————————————————————————&lt;br /&gt;
 Черный металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В пути</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161318</Id>
-		<VIN>EDXDB21BXTG006731</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В наличии</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161319</Id>
-		<VIN>EDXDB21B8TG009384</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В наличии</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161320</Id>
-		<VIN>EDXDB21B8TG009370</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В наличии</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161321</Id>
-		<VIN>EDXDB21B6TG009383</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В наличии</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161322</Id>
-		<VIN>EDXDB21B8TG009353</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В наличии</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161323</Id>
-		<VIN>EDXDD21B3TJ015137</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/a5c6d3e8-d9c9-46c9-ad2b-e66630a39455/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В пути</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161324</Id>
-		<VIN>EDXDB21B5TG009455</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В наличии</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161325</Id>
-		<VIN>EDXDD21BXTJ015698</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В пути</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161326</Id>
-		<VIN>EDXDD21B9TJ008483</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В пути</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161327</Id>
-		<VIN>EDXDB21B3TK011590</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В пути</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161330</Id>
-		<VIN>EDXDB21B7TK047671</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
-Тип кузова: кроссовер&lt;br /&gt;
-Количество дверей: 5&lt;br /&gt;
-Алюминиевые литые диски&lt;br /&gt;
-Размер дисков: 17 дюймов&lt;br /&gt;
-Шины 215/60R17&lt;br /&gt;
-________&lt;br /&gt;
-&lt;/em&gt; Дополнительные заводские опции&lt;/p&gt;</Description>
-		<Maintenance>
-			<Option>На гарантии</Option>
-		</Maintenance>
-		<MaxDiscount>699000</MaxDiscount>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<RegInRussia>Не на учете в РФ</RegInRussia>
-		<ActiveSafety>
-			<Option>Антиблокировка тормозов</Option>
-			<Option>Курсовая устойчивость</Option>
-		</ActiveSafety>
-		<Availability>В пути</Availability>
-		<ContactPhone>78482270470</ContactPhone>
-		<Modification>1.5T DCT (147 л.с.)</Modification>
-		<Transmission>Робот</Transmission>
-		<Complectation>Актив</Complectation>
-		<ContactMethod>По телефону и в сообщениях</ContactMethod>
-		<ElectricDrive>
-			<Option>Передних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Складывания зеркал</Option>
-		</ElectricDrive>
-		<ClimateControl>Климат-контроль многозонный</ClimateControl>
-		<CreditDiscount>399000</CreditDiscount>
-		<AntitheftSystem>
-			<Option>Центральный замок</Option>
-			<Option>Иммобилайзер</Option>
-		</AntitheftSystem>
-		<InteriorOptions>
-			<Option>Кожаный руль</Option>
-		</InteriorOptions>
-		<TradeinDiscount>300000</TradeinDiscount>
-		<DrivingAssistance>
-			<Option>Бортовой компьютер</Option>
-			<Option>Круиз-контроль</Option>
-			<Option>Парктроник задний</Option>
-			<Option>Датчик дождя</Option>
-			<Option>Датчик света</Option>
-		</DrivingAssistance>
-		<InsuranceDiscount>0</InsuranceDiscount>
-	</Ad>
-	<Ad>
-		<Id>CME_84161331</Id>
-		<VIN>EDXDB21B0TK019145</VIN>
-		<Make>JAECOO</Make>
-		<Year>2026</Year>
-		<Color>Белый</Color>
-		<Doors>5</Doors>
-		<Model>J6</Model>
-		<Power>147</Power>
-		<Price>2330000</Price>
-		<Images>
-			<Image url="https://avatars.avto.ru/get-cme-media/20341740/24e8d986-2fd5-493e-812b-22c1441fc66e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/4b21c513-c4bd-4e73-943e-c10cd3ead666/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/ec968421-9408-4a6d-81b3-9ed5ebfe685e/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16848505/4c0f57eb-ee39-4e24-9285-356ce92675e4/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/14586817/5e93af6b-c0b4-4b2e-905b-65a7f948eb59/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21604350/96e52d88-dfed-477e-b392-1730a23b33a9/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/19826183/b016278c-f83e-4bd2-899d-199e47ec38e7/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/ae1bc51b-1851-4be1-b8ac-def2e5632123/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20267153/94c9ea4d-0edc-4ba8-8b7f-238d215a216d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16145667/4e9313ae-1c03-4999-89c4-2fd37eb89ff5/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/519d9ada-36e7-4e66-9d95-191da83cbcf6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/2fd1b863-374f-4945-8578-f644a689b5d6/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16422223/3470a6ca-a920-4afa-ba9f-ddf2bf87f421/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/21089246/2c52bdc7-c919-4fb4-b8d2-88c8b3b699f0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/17396671/e49fde63-04e8-4b16-9921-8404c0352e99/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/18038845/8c0942ca-f63b-4057-a331-428a4f267234/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20344429/b4555457-e0c5-4b4a-99b5-8cc0012e9baf/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/e45f3e9a-7cfa-419c-9f27-4d0a5b842f4d/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/16296920/e6d0d7b4-f07f-4a87-a8e0-3a1a99ad8af0/optimize-png-jpeg" />
-			<Image url="https://avatars.avto.ru/get-cme-media/20927243/1fad1de3-24f6-4009-a346-27b828817742/optimize-png-jpeg" />
-		</Images>
-		<Lights>Светодиодные</Lights>
-		<Wheels>17"</Wheels>
-		<Address>Тольятти, ул. Ленина, 44с1</Address>
-		<Airbags>
-			<Option>Фронтальные</Option>
-			<Option>Боковые передние</Option>
-		</Airbags>
-		<CarType>Новые</CarType>
-		<Heating>
-			<Option>Передних сидений</Option>
-			<Option>Задних сидений</Option>
-			<Option>Зеркал</Option>
-			<Option>Руля</Option>
-		</Heating>
-		<BodyType>Внедорожник</BodyType>
-		<Category>Автомобили</Category>
-		<FuelType>Бензин</FuelType>
-		<Interior>Кожа</Interior>
-		<VideoURL />
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<EngineSize>1.5</EngineSize>
-		<Generation>I (2025—2026)</Generation>
-		<ListingFee>Package</ListingFee>
-		<Multimedia>
-			<Option>CD/DVD/Blu-ray</Option>
-			<Option>Bluetooth</Option>
-			<Option>USB</Option>
-			<Option>Управление на руле</Option>
-		</Multimedia>
-		<Description>&lt;p&gt;😎 Только в июне: минимальный платеж по автокредиту 12 260 руб. МАКСИМАЛЬНАЯ ВЫГОДА на JAECOO J6 от ОФИЦИАЛЬНОГО ДИЛЕРА - АВТОФАН в центре Тольятти!&lt;br /&gt;
-⚡️ Спецусловия только до конца июня:&lt;br /&gt;
-✔ Выгода до 400 000 ₽ — забирайте свой новый J6 на максимально привлекательных условиях по Трейд-ин и кредитным программам.&lt;br /&gt;
-✔ Автокредит 0,01% на 36 месяцев — забирайте машину сейчас, платите без переплат.&lt;br /&gt;
-✔ Кредит без первого взноса (срок до 84 мес.) — станьте владельцем прямо сегодня.&lt;br /&gt;
-Ваш автомобиль ждет вас! Салон находится в центре города: ул. Ленина, 44 📍&lt;br /&gt;
-🎁 Бонус с Авито: скидка 30 000 руб. за звонок с этого объявления. Наберите нас, чтобы закрепить условия.&lt;br /&gt;
-JAECOO J6 — это баланс классического строгого дизайна и современных технологий. Идеален для города и уверенно чувствует себя за его пределами.&lt;br /&gt;
-🚘 ХАРАКТЕРИСТИКИ И ОСНАЩЕНИЕ&lt;br /&gt;
-📍 Двигатель: 1.5 л (147 л.с., крутящий момент 210 Нм). Разгон до сотки за 10 сек.&lt;br /&gt;
-📍 Проходимость: Клиренс 176 мм, углы въезда/съезда 20° и 30° — бордюры и умеренное бездорожье больше не проблема.&lt;br /&gt;
-📍 Управляемость: Полностью независимая подвеска (многорычажка сзади) глотает неровности и четко держит трассу, а 18-е диски с профилем 235 мм добавляют устойчивости.&lt;br /&gt;
-📍 Оснащение: Умная камера 540° с эффектом «прозрачного шасси» для идеальной парковки.&lt;br /&gt;
-📍 Практичность: Уже установлен сертифицированный фаркоп для прицепов и активного отдыха.&lt;br /&gt;
-📍 Салон: Огромный планшет мультимедиа на 13,2 дюйма и атмосферная подсветка (64 оттенка).&lt;br /&gt;
-🤝 ПОЧЕМУ ГК «АВТОФАН»:&lt;br /&gt;
-✅ Мы официальный дилер. Работаем по договору, без серых схем и скрытых комиссий.&lt;br /&gt;
-✅ Честная гарантия до 7 лет (200 000 км пробега): 3 года заводской + 4 года техподдержки.&lt;br /&gt;
-✅ Быстрое одобрение сделок и индивидуальный подход к каждому клиенту.&lt;br /&gt;
-📲 ЗВОНИТЕ ИЛИ ПИШИТЕ ПРЯМО СЕЙЧАС! Машины по старым ценам уходят быстро. Ответим на все вопросы, забронируем за вами авто и запишем на бесплатный тест-драйв.&lt;/p&gt;
-&lt;p&gt;———————————————————————————&lt;br /&gt;
-ФУНКЦИОНАЛЬНОЕ ОБОРУДОВАНИЕ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Автоматическое запирание дверей на скорости&lt;br /&gt;
-Центральный замок с дистанционным управлением&lt;br /&gt;
-Бесключевой доступ (ключ в кармане)&lt;br /&gt;
-Светодиодные фары основного света&lt;br /&gt;
-Передние дневные светодиодные ходовые огни&lt;br /&gt;
-Функции автоматического включения фар в темное время (датчик света)&lt;br /&gt;
-Боковые зеркала с обогревом&lt;br /&gt;
-Обогрев лобового стекла&lt;br /&gt;
-Обогрев форсунок стеклоомывателя&lt;br /&gt;
-Обогрев передних сидений&lt;br /&gt;
-Обогрев сидений второго ряда&lt;br /&gt;
-Обогрев рулевого колеса&lt;br /&gt;
-Боковые зеркала с электрической регулировкой&lt;br /&gt;
-Электропривод складывания зеркал заднего вида&lt;br /&gt;
-Передние и задние электростеклоподъемники с защитой от защемления&lt;br /&gt;
-Водительское сиденье с электрической регулировкой в 6 направлениях&lt;br /&gt;
-Электрический усилитель рулевого управления&lt;br /&gt;
-Рулевая колонка с регулировкой в 4 направлениях&lt;br /&gt;
-Многофункциональное рулевое колесо&lt;br /&gt;
-Климат-контроль, 2 зоны&lt;br /&gt;
-Отдельная система кондиционирования для пассажиров: нет&lt;br /&gt;
-Аудиосистема с 6 динамиками&lt;br /&gt;
-Сенсорный дисплей мультимедийной системы 13.2 дюйма&lt;br /&gt;
-Беспроводное подключение КарПлей/Андроид Ауто (CarPlay/Android Auto)&lt;br /&gt;
-Система “Свободные руки” (Hands free) с Блютус (Bluetooth)-связью с мобильным телефоном&lt;br /&gt;
-1 разъем Ю-Эс-Би (USB) тип C (Type-C) и 1 разъем тип A (Type A) спереди&lt;br /&gt;
-2 разъема Ю-Эс-Би (USB) сзади&lt;br /&gt;
-Задние датчики парковки&lt;br /&gt;
-Электропривод двери багажника&lt;br /&gt;
-Складная спинка сидений 2 ряда в соотношении 1/3-2/3&lt;br /&gt;
-Выбор режима вождения&lt;br /&gt;
-Цветной экран с бортовым компьютером в панели приборов 8 дюймов&lt;br /&gt;
-Круиз-контроль&lt;br /&gt;
-Запуск двигателя кнопкой&lt;br /&gt;
-Дистанционный запуск двигателя и прогрева салона&lt;br /&gt;
-Функция автоматического включения работы дворников при дожде (датчик дождя)&lt;br /&gt;
-Светодиодные задние фонари&lt;br /&gt;
-Блокировка замков задних дверей от открывания детьми (детский замок)&lt;br /&gt;
-Функция отсрочки выключения фар (Фоллоу ми хоум (Follow me home))&lt;br /&gt;
-Пассажирское сиденье с механической регулировкой в 4-х направлениях&lt;br /&gt;
-Розетка на 12 В (12V) спереди и сзади&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-БЕЗОПАСНОСТЬ&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-2 подушки безопасности водителя и переднего пассажира&lt;br /&gt;
-2 боковые передние подушки безопасности&lt;br /&gt;
-Антиблокировочная тормозная система Эй-Би-Эс (ABS)&lt;br /&gt;
-Система стабилизации курсовой устойчивости И-Эс-Си (ESC)&lt;br /&gt;
-Система распределения тормозного усилия И-Би-Ди (EBD)&lt;br /&gt;
-Система помощи при старте в гору: Эй-Эй-Си (HAC)&lt;br /&gt;
-Ассистент спуска с горы (HDC)&lt;br /&gt;
-Система мониторинга давления и температуры в шинах (TPMS)&lt;br /&gt;
-Электрический стояночный тормоз с функцией автоматического удержания (Auto Hold)&lt;br /&gt;
-Система удержания детских кресел для 2 ряда: Ай-Софикс (Isofix)&lt;br /&gt;
-Иммобилайзер&lt;br /&gt;
-ЭРА-ГЛОНАСС&lt;br /&gt;
-Передние ремни безопасности с регулировкой по высоте&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ИНТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Количество мест: 5&lt;br /&gt;
-Тип сидений: обычные&lt;br /&gt;
-Отделка сидений из искусственной кожи&lt;br /&gt;
-Цвет обивки сидений: черный&lt;br /&gt;
-Цвет передней панели: черный&lt;br /&gt;
-Цвет коврового покрытия: черный&lt;br /&gt;
-Цвет потолка: черный&lt;br /&gt;
-Рулевое колесо с отделкой кожей&lt;br /&gt;
-Передний центральный подлокотник с емкостью для хранения&lt;br /&gt;
-Дефлекторы для 2 ряда&lt;br /&gt;
-Зеркало в солнцезащитном козырьке водителя и пассажира&lt;br /&gt;
-Подсветка перчаточного отделения&lt;br /&gt;
-Центральный подлокотник для 2 ряда сидений&lt;br /&gt;
-Подсветка багажного отделения&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-ЭКСТЕРЬЕР&lt;br /&gt;
-———————————————————————————&lt;br /&gt;
-Белый металлик&lt;em&gt;&lt;br /&gt;
 Тип кузова: кроссовер&lt;br /&gt;
 Количество дверей: 5&lt;br /&gt;
 Алюминиевые литые диски&lt;br /&gt;
